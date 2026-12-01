@@ -39,8 +39,8 @@ function setLanguage(lang) {
   language.setAttribute('aria-label', uz ? 'Русский' : 'O‘zbekcha');
   document.querySelector('nav').setAttribute('aria-label', uz ? 'Asosiy menyu' : 'Основное меню');
   document.title = uz ? 'Zerona Clean — Toshkentda tozalash xizmati' : 'Zerona Clean — клининг в Ташкенте';
-  document.querySelector('.hero-visual img').alt = uz ? 'Yorug‘ mehmonxona va yumshoq mebel' : 'Светлая гостиная с мягкой мебелью';
-  document.querySelector('.service-image img').alt = uz ? 'Zamonaviy yorug‘ interyer' : 'Современный интерьер со светлыми поверхностями';
+  document.querySelector('.hero-visual img').alt = uz ? 'Zerona Clean jamoasi baland derazali zalni tozalamoqda' : 'Команда Zerona Clean убирает зал с высокими окнами';
+  document.querySelector('.service-image img').alt = uz ? 'Zerona Clean xodimlari shisha to‘siqlarni tozalamoqda' : 'Сотрудники Zerona Clean очищают стеклянные ограждения';
   const selected = select.value;
   select.replaceChildren(new Option(uz ? 'Xizmatni tanlang' : 'Выберите услугу', ''));
   names.forEach((name, index) => select.add(new Option(name.textContent, index)));
