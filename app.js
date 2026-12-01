@@ -2,7 +2,7 @@ const names = [...document.querySelectorAll('summary strong')];
 const select = document.querySelector('#service');
 const language = document.querySelector('.language');
 const translations = {
-  'nav a': ['Xizmatlar', 'Qanday ishlaymiz', 'Aloqa'],
+  'nav a': ['Xizmatlar', 'Ishlarimiz', 'Qanday ishlaymiz', 'Aloqa'],
   '.eyebrow': ['PROFESSIONAL TOZALASH · TOSHKENT', 'XIZMATLAR', 'QANDAY ISHLAYMIZ', 'TOSHKENT'],
   'h1': ['Har bir detalda<br><em>tozalik.</em>'],
   '.intro': ['Uylar va tijorat binolarini tozalaymiz. Interyerga ehtiyotkorlik bilan yondashib, har bir detalga e’tibor beramiz.'],
@@ -10,9 +10,10 @@ const translations = {
   '.text-link': ['Barcha xizmatlar <span>↓</span>'],
   'figcaption > span:last-child': ['Uy va biznes<br>uchun tozalash'],
   '.strip p': ['Uy va xonadonlar', 'Ofis va binolar', 'Mebel kimyoviy tozalovi', 'Ta’mirdan keyingi tozalash'],
-  'h2': ['Sizga mos<br><em>tozalash xizmati.</em>', 'So‘rovdan <em>tozalashgacha.</em>', 'Tozalashni<br><em>muhokama qilamizmi?</em>'],
+  'h2': ['Sizga mos<br><em>tozalash xizmati.</em>', 'Bizning <em>ishlarimiz.</em>', 'So‘rovdan <em>tozalashgacha.</em>', 'Tozalashni<br><em>muhokama qilamizmi?</em>'],
   '.section-head > p': ['Xizmatni tanlang, ish hajmi va narxini aniqlaymiz.'],
   'summary strong': ['Umumiy tozalash', 'Ta’mirdan keyingi tozalash', 'Biznes uchun tozalash', 'Mebel va gilamlarni tozalash', 'Fasadlarni yuvish'],
+  '.gallery figcaption': ['Fasadni yuvish', 'Polni chuqur tozalash', 'Interyerni tozalash', 'Yuzalarni yuvish'],
   'details p': ['Oshxona, sanuzel va xonalarni chuqur tozalaymiz. Yuzalar va yetish qiyin bo‘lgan joylarga e’tibor beramiz.', 'Qurilish changini tozalab, xonani ko‘chib kirish yoki ochilishga tayyorlaymiz.', 'Ofis va tijorat binolarini tozalaymiz. Hududlar, ish hajmi va qulay vaqtni kelishamiz.', 'Divan, kreslo, matras va gilamlarni materialiga mos usulda chuqur tozalaymiz.', 'Fasadlarni professional uskunalar bilan yuvamiz. Sirt va obyektga kirish imkoniyatini baholaymiz.'],
   'details a': Array(5).fill('Xizmatni tanlash ↗'),
   '.steps h3': ['Obyekt haqida yozing', 'Tafsilotlarni kelishamiz', 'Tozalash uchun kelamiz'],
